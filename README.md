@@ -1,0 +1,2 @@
+# daily-ai-project-2026-12-04-steersense-latent-activation-steering-studio
+SteerSense is an interpretable NLP experimentation engine and runtime inference proxy that extracts concept steering vectors from contrastive prompt pairs and intervenes directly into Transformer residual stream activations without updating model weights. It enables engineers to systematically evaluate, calibrate, and modulate generative behavior (
